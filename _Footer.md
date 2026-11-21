@@ -1,0 +1,1 @@
+Generated from [TheTowerSDK](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main) — do not edit here. Docs and live demos: [https://beardedunicorn.github.io/TheTowerSDK/](https://beardedunicorn.github.io/TheTowerSDK/)

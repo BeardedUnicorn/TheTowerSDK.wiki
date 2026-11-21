@@ -1,0 +1,21 @@
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+
+# Lab: Reroll Daily Mission
+
+|  |  |
+| --- | --- |
+| **Category** | Main |
+| **Levels** | 1 |
+| **Unlocks at** | Tier 4, wave 30 |
+
+## Levels
+
+| Level | Value | Research time | Coin cost |
+| --- | --- | --- | --- |
+| 1 | 1 | 39:59:59 | 20M |
+
+Back to [Labs](Labs).
+
+---
+
+_Read from `LAB_CATALOG`, `LAB_UNLOCKS` in `@beardedunicorn/thetowersdk/data`. Game data as of v29.2.0._
