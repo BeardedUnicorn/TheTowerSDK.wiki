@@ -233,10 +233,10 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Hunter's Realm | Damage | 5% | Epic | Sands of Time | 700 medals during the Sands of Time event |
 | Ancient Art | Cash | 2% | Rare | Cthulhu | 350 medals during the Cthulhu event |
 | Ancient Knowledge | Crit Chance | 2% | Epic | Cthulhu | 700 medals during the Cthulhu event |
-| Starlight Yarn | Defense Absolute | 2% | Rare | Purchased from the Season 10 Guild Store | Purchased from the Season 10 Guild Store |
-| Galactic Beverage | Crit Factor | 5% | Epic | Purchased from the Season 10 Guild Store | Purchased from the Season 10 Guild Store |
-| Manta Ray | Attack Speed | 1% | Rare | Ocean Night | 350 medals during the Ocean Night event |
-| Pearl Shell | Free Attack Upgrade | 2% | Epic | Ocean Night | 700 medals during the Ocean Night event |
+| Starlight Yarn | Defense Absolute | 2% | Rare | Meowy Night | 350 medals during the Meowy Night event |
+| Galactic Beverage | Crit Factor | 5% | Epic | Meowy Night | 700 medals during the Meowy Night event |
+| Manta Ray | Attack Speed | 1% | Rare | Season 10 Guild Store | Purchased from the Season 10 Guild Store |
+| Pearl Shell | Free Attack Upgrade | 2% | Epic | Season 10 Guild Store | Purchased from the Season 10 Guild Store |
 | Magic Elixir | Recovery Amount | 2% | Rare | Season 11 Guild Store | Purchased from the Season 11 Guild Store |
 | Elder Staff | Cash | 5% | Epic | Season 11 Guild Store | Purchased from the Season 11 Guild Store |
 | Automated Pen | Free Defense Upgrade | 1% | Rare | Steampunk | Earn 350 medals during the Steampunk event |

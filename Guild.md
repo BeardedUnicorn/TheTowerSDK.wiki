@@ -30,7 +30,7 @@ Guild membership and what it pays out — the weekly box, the seasonal shop, and
 | Guild Season 7 | Elemental Explosion, Quasar |
 | Guild Season 8 | Perfect Catch, Collector's Spirit |
 | Guild Season 9 | Magic Cards, Dangerous Tricks |
-| Guild Season 10 | Starlight Yarn, Galactic Beverage |
+| Guild Season 10 | Manta Ray, Pearl Shell |
 | Guild Season 11 | Magic Elixir, Elder Staff |
 | Guild Season 12 | Cave Map, Treasure Guardian |
 
