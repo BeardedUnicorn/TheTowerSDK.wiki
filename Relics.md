@@ -2,7 +2,7 @@
 
 # Relics
 
-331 relics.
+335 relics.
 
 ## How Relics Are Unlocked
 
@@ -35,7 +35,7 @@ Damage relic totals cover offensive throughput, critical scaling, armor breaking
 | Damage | 144% |
 | Ultimate Damage | 52% |
 | Attack Speed | 20% |
-| Crit Chance | 18% |
+| Crit Chance | 20% |
 | Crit Factor | 120% |
 | Damage/Meter | 98% |
 | Super Critical Chance | 6% |
@@ -51,7 +51,7 @@ Defense relic totals cover survivability, mitigation, orb control, knockback str
 | Health | 136% |
 | Health Regen | 41% |
 | Defense | 6% |
-| Defense Absolute | 76% |
+| Defense Absolute | 78% |
 | Thorns | 16% |
 | Knockback Force | 35% |
 | Orb Speed | 36% |
@@ -66,8 +66,8 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Cash | 41% |
 | Coins | 99% |
 | Free Attack Upgrade | 17% |
-| Free Defense Upgrade | 12% |
-| Free Utility Upgrade | 10% |
+| Free Defense Upgrade | 13% |
+| Free Utility Upgrade | 12% |
 | Recovery Amount | 22% |
 | Enemy Attack Level Skip | 2% |
 | Enemy Health Level Skip | 2% |
@@ -249,6 +249,8 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Chained Hex | Damage / Meter | 5% | Epic | Fractals | Earn 700 medals during the Fractals event |
 | Rain Gauge | Free Attack Upgrade | 1% | Rare | Rainfall | Earn 350 medals during the Rainfall event |
 | Thunder Strike | Thorns | 2% | Epic | Rainfall | Earn 700 medals during the Rainfall event |
+| Wolf Paw | Defense Absolute | 2% | Rare | Howling Wolf | Earn 350 medals during the Howling Wolf event |
+| Midnight Forest | Free Utility Upgrade | 2% | Epic | Howling Wolf | Earn 700 medals during the Howling Wolf event |
 | Cave Map | Health Regen | 2% | Rare | Season 12 Guild Store | Purchased from the Season 12 Guild Store |
 | Treasure Guardian | Crit Chance | 2% | Epic | Season 12 Guild Store | Purchased from the Season 12 Guild Store |
 | Cassette | Coins | 2% | Rare | Retrowave | Earn 350 medals during the Retrowave event |
@@ -408,6 +410,8 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Fractal Core | Orb Speed | 5% | Epic | Fractals | Earn 1100 medals during the Fractals event |
 | Changing Winds | Knockback Force | 2% | Rare | Rainfall | Earn 550 medals during the Rainfall event |
 | Weather Talisman | Attack Speed | 2% | Epic | Rainfall | Earn 1100 medals during the Rainfall event |
+| Fang Amulet | Free Defense Upgrade | 1% | Rare | Howling Wolf | Earn 550 medals during the Howling Wolf event |
+| Lycan Essence | Crit Chance | 2% | Epic | Howling Wolf | Earn 1100 medals during the Howling Wolf event |
 | Love Letter | Damage / Meter | 2% | Rare | Valentine | Earn 550 medals during the Valentine event |
 | Pierced Heart | Ultimate Damage | 5% | Epic | Valentine | Earn 1100 medals during the Valentine event |
 | Space Distortion | Attack Speed | 1% | Rare | What Time Is It? | What time is it? |
