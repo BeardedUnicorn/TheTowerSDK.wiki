@@ -4,14 +4,14 @@
 
 | Wave | Standard | Premium |
 | --- | --- | --- |
-| 10 | Max Rend Armor Multi | 300m Coins |
+| 10 | Max Rend Armor Multiplier | 300m Coins |
 | 20 | 50 Gems | 50 Gems |
 | 30 | 15 Stones | 20 Stones |
 | 40 | 60 Gems | 60 Gems |
 | 50 | 15 Stones | 20 Stones |
 | 60 | 300m Coins | 600m Coins |
 | 70 | 15 Stones | 20 Stones |
-| 80 | Ranged Enemy Range Lab | 100 Gems |
+| 80 | Ranged Enemy Range | 100 Gems |
 | 90 | 15 Stones | 20 Stones |
 | 100 | Tier 14 | 180 Gems |
 | 150 | 20 Stones | 25 Stones |

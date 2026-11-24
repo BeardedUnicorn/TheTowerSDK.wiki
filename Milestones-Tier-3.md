@@ -6,17 +6,17 @@
 | --- | --- | --- |
 | 10 | Guilds | 5k Coins |
 | 20 | 10 Gems | 15 Gems |
-| 30 | Damage/Meter | 7.5k Coins |
+| 30 | Damage / Meter | 7.5k Coins |
 | 40 | 10k Coins | 10k Coins |
 | 50 | Shockwave Size | 30 Gems |
 | 60 | 25k Coins | 25k Coins |
 | 70 | 25 Gems | 35 Gems |
-| 80 | Orb Speed | 50k Coins |
+| 80 | Orbs Speed | 50k Coins |
 | 90 | 30 Gems | 40 Gems |
 | 100 | Tier 4 | 70 Gems |
 | 150 | Second Wind Blast | 300k Coins |
 | 200 | Package After Boss | 500k Coins |
-| 250 | Death Wave Labs | 1m Coins |
+| 250 | Death Wave Health, Death Wave Coin Bonus, Death Wave Cells Bonus, Death Wave Damage Amplifier, Death Wave Armor Stripping | 1m Coins |
 | 300 | Double Death Ray | 2.5m Coins |
 | 400 | Spotlight Missiles | 5m Coins |
 | 500 | 30 Gems | 40 Gems |

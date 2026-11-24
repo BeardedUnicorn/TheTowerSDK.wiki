@@ -9,7 +9,7 @@
 | 30 | 35 Stones | 40 Stones |
 | 40 | 140 Gems | 140 Gems |
 | 50 | 30 Stones | 45 Stones |
-| 60 | Enhancement Coin Discount Lab | 5T Coins |
+| 60 | Enhancement Attack - Coin Discount, Enhancement Defense - Coin Discount, Enhancement Utility - Coin Discount | 5T Coins |
 | 70 | 30 Stones | 45 Stones |
 | 80 | 120 Gems | 120 Gems |
 | 90 | 35 Stones | 40 Stones |
@@ -21,7 +21,7 @@
 | 400 | 40 Stones | 55 Stones |
 | 500 | 300 Gems | 300 Gems |
 | 750 | 40 Stones | 50 Stones |
-| 1000 | Group 4 BC Labs | 350 Gems |
+| 1000 | Ultimate Weapon Durations, Death Defy Down, Energy Shields Down, Enemy Level Skip Reduction | 350 Gems |
 | 1250 | 40 Stones | 50 Stones |
 | 1500 | 320 Gems | 400 Gems |
 | 2000 | 50 Stones | 70 Stones |

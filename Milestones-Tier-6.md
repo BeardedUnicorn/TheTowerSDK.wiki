@@ -9,7 +9,7 @@
 | 30 | Land Mine Damage, Land Mine Decay | 900k Coins |
 | 40 | 25 Gems | 30 Gems |
 | 50 | Extra Orb Adjuster | 1.3m Coins |
-| 60 | Bot Bot Cooldown | 2.5m Coins |
+| 60 | Bot Bot - Cooldown | 2.5m Coins |
 | 70 | 5 Stones | 10 Stones |
 | 80 | Extra Extra Orbs | 4m Coins |
 | 90 | 35 Gems | 60 Gems |
@@ -20,7 +20,7 @@
 | 300 | 40 Gems | 60 Gems |
 | 400 | 45 Gems | 10 Stones |
 | 500 | 50 Gems | 70 Gems |
-| 750 | Orb Boss Hit | 20m Coins |
+| 750 | Orbs Boss Hit | 20m Coins |
 | 1000 | 10 Stones | 15 Stones |
 | 1250 | 60 Gems | 80 Gems |
 | 1500 | 10 Stones | 15 Stones |

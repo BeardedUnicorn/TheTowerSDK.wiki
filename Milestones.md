@@ -13,7 +13,7 @@
 | Unlock Perks | 2 | 150 |
 | Guilds | 3 | 10 |
 | Unlock Dissonance | 4 | 90 |
-| Workshop Enhancement | 12 | 60 |
+| Workshop Enhancements | 12 | 60 |
 | Card Mastery Unlock | 16 | 100 |
 | Assist Module | 19 | 40 |
 

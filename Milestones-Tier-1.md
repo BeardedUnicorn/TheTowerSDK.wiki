@@ -14,7 +14,7 @@
 | 80 | 1.5k Coins | 8k Coins |
 | 90 | 20 Gems | 20 Gems |
 | 100 | Tier 2 | 50 Gems |
-| 150 | Lab Speed | 2.5k Coins |
+| 150 | Labs Speed | 2.5k Coins |
 | 200 | 20 Gems | 25 Gems |
 | 250 | More Round Stats | 30k Coins |
 | 300 | 25 Gems | 25 Gems |

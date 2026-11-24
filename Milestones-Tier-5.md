@@ -9,13 +9,13 @@
 | 30 | Defense % | 500k Coins |
 | 40 | Ban Perks | 30 Gems |
 | 50 | 500k Coins | 750k Coins |
-| 60 | Flame Bot Cooldown | 40 Gems |
-| 70 | Thunder Bot Cooldown | 1m Coins |
-| 80 | Golden Bot Cooldown | 45 Gems |
-| 90 | Amplify Bot Cooldown | 2.5m Coins |
+| 60 | Flame Bot - Cooldown | 40 Gems |
+| 70 | Thunder Bot - Cooldown | 1m Coins |
+| 80 | Golden Bot - Cooldown | 45 Gems |
+| 90 | Amplify Bot - Cooldown | 2.5m Coins |
 | 100 | Tier 6 | 80 Gems |
 | 150 | Black Hole Damage, Black Hole Coin Bonus | 3m Coins |
-| 200 | Super Crit Chance, Super Crit Multiplier | 5m Coins |
+| 200 | Super Crit Chance, Super Crit Mult | 5m Coins |
 | 250 | 5 Stones | 10 Stones |
 | 300 | 35 Gems | 50 Gems |
 | 400 | 45 Gems | 60 Gems |

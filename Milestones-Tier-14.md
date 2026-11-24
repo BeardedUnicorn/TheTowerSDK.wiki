@@ -5,11 +5,11 @@
 | Wave | Standard | Premium |
 | --- | --- | --- |
 | 10 | 1.5b Coins | 3.0b Coins |
-| 20 | BH Disable Ranged | 75 Gems |
+| 20 | Black Hole disable Ranged Enemies | 75 Gems |
 | 30 | 20 Stones | 30 Stones |
 | 40 | Wall Fortification | 90 Gems |
-| 50 | Card: UW Crit | 30 Stones |
-| 60 | Recharge Barrage, Recharge Second Wind, Recharge Demon Mode, Recharge Nuke | 6b Coins |
+| 50 | Card: Ultimate Crit | 30 Stones |
+| 60 | Recharge Second Wind, Recharge Demon Mode, Recharge Missile Barrage, Recharge Nuke | 6b Coins |
 | 70 | 20 Stones | 30 Stones |
 | 80 | 150 Gems | 150 Gems |
 | 90 | 20 Stones | 30 Stones |

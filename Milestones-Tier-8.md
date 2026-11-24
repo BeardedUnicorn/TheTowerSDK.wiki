@@ -8,7 +8,7 @@
 | 20 | Unmerge Module | 30 Gems |
 | 30 | 5 Stones | 5 Stones |
 | 40 | 30 Gems | 40 Gems |
-| 50 | Missile Barrage, Missile Barrage Quantity | 12m Coins |
+| 50 | Missile Barrage | 12m Coins |
 | 60 | 35 Gems | 50 Gems |
 | 70 | 10m Coins | 20m Coins |
 | 80 | 5 Stones | 10 Stones |

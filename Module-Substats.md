@@ -28,9 +28,9 @@
 
 | Substat | Common | Rare | Epic | Legendary | Mythic | Ancestral |
 | --- | --- | --- | --- | --- | --- | --- |
-| Health Regen | +0.2x | +0.4x | +0.6x | +1x | +2x | +4x |
+| Health Regen | +20% | +40% | +60% | +100% | +200% | +400% |
 | Defense % | +1% | +2% | +3% | +5% | +6% | +8% |
-| Defense Absolute | 0.15x | 0.25x | +0.4x | +1x | +5x | +10x |
+| Defense Absolute | +15% | +25% | +40% | +100% | +500% | +1000% |
 | Thorns Damage | — | — | +2% | +4% | +7% | +10% |
 | Lifesteal | — | — | +0.3% | +0.5% | +1.5% | +2% |
 | Knockback Chance | — | — | +2% | +4% | +6% | +9% |

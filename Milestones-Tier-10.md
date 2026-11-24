@@ -7,10 +7,10 @@
 | 10 | 20m Coins | 40m Coins |
 | 20 | 40 Gems | 40 Gems |
 | 30 | 5 Stones | 10 Stones |
-| 40 | Module Shard Cost, Module Coin Cost, Rare Drop Chance, Substat Effect Bans | 50 Gems |
-| 50 | Flame Bot Burn Stack, Thunder Bot Linger Time, Golden Bot Duration, Amplify Bot Duration, Bot Bot Duration | 60 Gems |
+| 40 | Module Shard Cost, Module Coin Cost, Rare Drop Chance, Cannon Effect Bans, Armor Effect Bans, Generator Effect Bans, Core Effect Bans | 50 Gems |
+| 50 | Flame Bot - Burn Stack, Thunder Bot - Linger Time, Golden Bot - Duration, Amplify Bot - Duration, Bot Bot - Duration | 60 Gems |
 | 60 | 5 Stones | 10 Stones |
-| 70 | Wall Thorns, Wall Regen | 65m Coins |
+| 70 | Wall Regen, Wall Thorns | 65m Coins |
 | 80 | 60 Gems | 70 Gems |
 | 90 | 5 Stones | 10 Stones |
 | 100 | Tier 11 | 140 Gems |

@@ -9,7 +9,7 @@
 | 30 | 10 Stones | 15 Stones |
 | 40 | 50 Gems | 60 Gems |
 | 50 | 10 Stones | 15 Stones |
-| 60 | Workshop Enhancement | 300m Coins |
+| 60 | Workshop Enhancements | 300m Coins |
 | 70 | 10 Stones | 15 Stones |
 | 80 | 90 Gems | 90 Gems |
 | 90 | 10 Stones | 15 Stones |

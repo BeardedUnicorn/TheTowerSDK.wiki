@@ -11,14 +11,14 @@
 | 50 | Workshop Defense Discount | 30 Gems |
 | 60 | Workshop Utility Discount | 1k Coins |
 | 70 | 20 Gems | 30 Gems |
-| 80 | Interest %, Max Interest | 5k Coins |
+| 80 | Interest, Max Interest | 5k Coins |
 | 90 | Modules | 25k Coins |
 | 100 | Tier 3 | 50 Gems |
 | 150 | Unlock Perks | 100k Coins |
 | 200 | 25 Gems | 30 Gems |
 | 250 | First Perk Choice | 200k Coins |
 | 300 | 30 Gems | 35 Gems |
-| 400 | Improve Trade-Off Perks | 3m Coins |
+| 400 | Improve Trade-off Perks | 3m Coins |
 | 500 | 30 Gems | 40 Gems |
 | 750 | Card: Recovery Package Chance | 5 Stones |
 | 1000 | Garlic Thorns | 45 Gems |

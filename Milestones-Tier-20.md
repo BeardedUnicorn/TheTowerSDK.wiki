@@ -9,9 +9,9 @@
 | 30 | 30 Stones | 35 Stones |
 | 40 | 120 Gems | 120 Gems |
 | 50 | 30 Stones | 35 Stones |
-| 60 | Group 2 BC Labs | 3000b Coins |
+| 60 | Armored Enemies, Enemy Speed, More Enemies, Enemy Attack Speed | 3000b Coins |
 | 70 | 30 Stones | 35 Stones |
-| 80 | Area of Effect Card | 140 Gems |
+| 80 | Card: Area of Effect | 140 Gems |
 | 90 | 30 Stones | 35 Stones |
 | 100 | 180 Gems | 160 Gems |
 | 150 | 30 Stones | 40 Stones |

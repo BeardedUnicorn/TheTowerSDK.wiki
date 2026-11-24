@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 10 | 50k Coins | 100k Coins |
 | 20 | 20 Gems | 25 Gems |
-| 30 | Workshop Respec, Reroll Daily Missions | 150k Coins |
+| 30 | Workshop Respec, Reroll Daily Mission | 150k Coins |
 | 40 | Card: Cells | 30 Gems |
 | 50 | Auto Pick Perks | 200k Coins |
 | 60 | 30 Gems | 40 Gems |
@@ -17,7 +17,7 @@
 | 150 | Target Priority | 1m Coins |
 | 200 | Golden Tower Bonus, Golden Tower Duration | 1.5m Coins |
 | 250 | 35 Gems | 45 Gems |
-| 300 | Energy Shield Extra Hits | 8m Coins |
+| 300 | Energy Shield Extra Hit | 8m Coins |
 | 400 | 40 Gems | 50 Gems |
 | 500 | 40 Gems | 10 Stones |
 | 750 | 45 Gems | 60 Gems |
