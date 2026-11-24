@@ -223,16 +223,16 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Northern Mountains | Defense % | 2% | Epic | Aurora (3) | 700 Medals |
 | Quasar | Health | 5% | Epic | Guild Season 7 | 150 Tokens |
 | Crop Circles | Knockback Force | 5% | Epic | Aliens (3) | 700 medals |
-| Mining Drone | Free Attack Upgrade | 1% | Rare | Interstellar | 350 medals during the Interstellar event |
-| Meteor Impact | Damage / Meter | 5% | Epic | Interstellar | 700 medals during the Interstellar event |
-| Prismatic Star | Recovery Amount | 2% | Rare | Faster Than Light | 350 medals during the Faster Than Light event |
-| Rainbow | Knockback Force | 5% | Epic | Faster Than Light | 700 medals during the Faster Than Light event |
-| Flying Object | Free Utility Upgrade | 1% | Rare | Gravity | 350 medals during the Gravity event |
-| Space Nebula | Free Defense Upgrade | 2% | Epic | Gravity | 700 medals during the Gravity event |
-| Ancient Footprint | Health | 2% | Rare | Sands of Time | 350 medals during the Sands of Time event |
-| Hunter's Realm | Damage | 5% | Epic | Sands of Time | 700 medals during the Sands of Time event |
-| Ancient Art | Cash | 2% | Rare | Cthulhu | 350 medals during the Cthulhu event |
-| Ancient Knowledge | Crit Chance | 2% | Epic | Cthulhu | 700 medals during the Cthulhu event |
+| Mining Drone | Free Attack Upgrade | 1% | Rare | Meteor Shower | 350 medals during the Meteor Shower event |
+| Meteor Impact | Damage / Meter | 5% | Epic | Meteor Shower | 700 medals during the Meteor Shower event |
+| Prismatic Star | Recovery Amount | 2% | Rare | Prismatic Lines | 350 medals during the Prismatic Lines event |
+| Rainbow | Knockback Force | 5% | Epic | Prismatic Lines | 700 medals during the Prismatic Lines event |
+| Flying Object | Free Utility Upgrade | 1% | Rare | Interstellar | 350 medals during the Interstellar event |
+| Space Nebula | Free Defense Upgrade | 2% | Epic | Interstellar | 700 medals during the Interstellar event |
+| Ancient Footprint | Health | 2% | Rare | Jurassic | 350 medals during the Jurassic event |
+| Hunter's Realm | Damage | 5% | Epic | Jurassic | 700 medals during the Jurassic event |
+| Ancient Art | Cash | 2% | Rare | Sands of Time | 350 medals during the Sands of Time event |
+| Ancient Knowledge | Crit Chance | 2% | Epic | Sands of Time | 700 medals during the Sands of Time event |
 | Starlight Yarn | Defense Absolute | 2% | Rare | Meowy Night | 350 medals during the Meowy Night event |
 | Galactic Beverage | Crit Factor | 5% | Epic | Meowy Night | 700 medals during the Meowy Night event |
 | Manta Ray | Attack Speed | 1% | Rare | Season 10 Guild Store | Purchased from the Season 10 Guild Store |
@@ -386,16 +386,16 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 | Carousel Of Joy | Coins | 5% | Epic | Amusement Park | 1100 Medals |
 | Cosmic Impact | Orb Speed | 5% | Epic | Amusement Park | 1100 Medals |
 | Alien Implants | Ultimate Damage | 5% | Epic | Aliens (3) | 1100 Medals |
-| Precious Minerals | Crit Factor | 2% | Rare | Interstellar | 550 medals during the Interstellar event |
-| Asteroid Belt | Health Regen | 5% | Epic | Interstellar | 1100 medals during the Interstellar event |
-| Light Spectrum | Thorns | 1% | Rare | Faster Than Light | 550 medals during the Faster Than Light event |
-| Light Scattering | Attack Speed | 2% | Epic | Faster Than Light | 1100 medals during the Faster Than Light event |
-| Binary System | Orb Speed | 2% | Rare | Gravity | 550 medals during the Gravity event |
-| Rogue Planet | Crit Chance | 2% | Epic | Gravity | 1100 medals during the Gravity event |
-| Spiral Nautilus | Free Attack Upgrade | 1% | Rare | Sands of Time | 550 medals during the Sands of Time event |
-| Tyrant's Skull | Lab Speed | 4% | Epic | Sands of Time | 1100 medals during the Sands of Time event |
-| Ancient Writing | Attack Speed | 1% | Rare | Cthulhu | 550 medals during the Cthulhu event |
-| Grand Pyramid | Ultimate Damage | 5% | Epic | Cthulhu | 1100 medals during the Cthulhu event |
+| Precious Minerals | Crit Factor | 2% | Rare | Meteor Shower | 550 medals during the Meteor Shower event |
+| Asteroid Belt | Health Regen | 5% | Epic | Meteor Shower | 1100 medals during the Meteor Shower event |
+| Light Spectrum | Thorns | 1% | Rare | Prismatic Lines | 550 medals during the Prismatic Lines event |
+| Light Scattering | Attack Speed | 2% | Epic | Prismatic Lines | 1100 medals during the Prismatic Lines event |
+| Binary System | Orb Speed | 2% | Rare | Interstellar | 550 medals during the Interstellar event |
+| Rogue Planet | Crit Chance | 2% | Epic | Interstellar | 1100 medals during the Interstellar event |
+| Spiral Nautilus | Free Attack Upgrade | 1% | Rare | Jurassic | 550 medals during the Jurassic event |
+| Tyrant's Skull | Lab Speed | 4% | Epic | Jurassic | 1100 medals during the Jurassic event |
+| Ancient Writing | Attack Speed | 1% | Rare | Sands of Time | 550 medals during the Sands of Time event |
+| Grand Pyramid | Ultimate Damage | 5% | Epic | Sands of Time | 1100 medals during the Sands of Time event |
 | Cat Tome | Health Regen | 2% | Rare | Meowy Night | 550 medals during the Meowy Night event |
 | Celestial Fishbones | Coins | 5% | Epic | Meowy Night | 1100 medals during the Meowy Night event |
 | Gadget Glasses | Health | 2% | Rare | Steampunk | Earn 550 medals during the Steampunk event |

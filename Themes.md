@@ -78,8 +78,8 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Brain | — |
 | Rabbit In Hat | — |
 | Cake | — |
-| Meteorite | — |
-| Baby Dino | — |
+| Meteorite | Meteor Shower |
+| Baby Dino | Jurassic |
 | Seahorse | — |
 | Fairy | — |
 | Automaton | — |
@@ -144,8 +144,8 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Neuron | — |
 | Magician | — |
 | 5th Anniversary | — |
-| Meteor Shower | — |
-| Jurassic Forest | — |
+| Meteor Shower | Meteor Shower |
+| Jurassic Forest | Jurassic |
 | Coral Reef | — |
 | Fairy Forest | — |
 | Steampunk | — |
