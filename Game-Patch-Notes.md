@@ -4,11 +4,11 @@
 
 The developers’ own announcements, and how to read them: what the archive covers, how a forwarded note hides its text and its date, and how a version is taken from one.
 
-259 notes, from 2021-07-15 to 2026-11-19.
+261 notes, from 2021-07-15 to 2026-11-24.
 
 | Year | Notes | Versions |
 | --- | --- | --- |
-| [2026](Game-Patch-Notes-2026) | 77 | 27.3.3 to 29.2.1 |
+| [2026](Game-Patch-Notes-2026) | 79 | 27.3.3 to 29.2.3 |
 | [2025](Game-Patch-Notes-2025) | 45 | 26.0 to 27.3.2 |
 | [2024](Game-Patch-Notes-2024) | 39 | 0.22.9 to 25.7.2 |
 | [2023](Game-Patch-Notes-2023) | 34 | 0.17.9 to 0.22.5 |

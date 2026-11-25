@@ -2,6 +2,27 @@
 
 # Game Patch Notes 2026
 
+## 2026-11-24 · 29.2.3 · Update
+
+**v29.2.3 Patch Notes - November 24, 2026**
+
+Hello Tower Defenders! One more patch is coming your way from v29.2. This patch affects some new users and returning users who have not played in a very long time. As such, this should not affect our existing players:
+
+* Fixed a bug that was showing the login screen to new players instead of immediately start the first game instance
+* This should reduce confusion when a new player wants to play The Tower, and is misled into thinking they need to log into an existing account.
+
+We look forward to sharing more information about our last update of the year in the next few weeks. Thanks for your patience!
+
+## 2026-11-21 · 29.2.2 · Update
+
+**v29.2.2 Patch Notes - November 21, 2026**
+
+Hi Defenders! We have another small fix coming your way shortly.
+
+This patch includes a fix to tournament reward validation. We’ll be releasing this update shortly, and hope to be fully rolled out by the end of the day. Please let us know if you are experiencing any other issues when receiving tournament rewards.
+
+Thank you very much, and happy defending!
+
 ## 2026-11-19 · 29.2.1 · Update
 
 **v29.2.1 Patch Notes - November 19, 2026**
