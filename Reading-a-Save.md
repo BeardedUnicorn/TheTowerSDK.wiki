@@ -18,6 +18,7 @@
 | `readLifetimeFromSaveRoot` | Lifetime totals |
 | `readDissonanceCycleWavesFromSaveRoot` | Best wave per tier this dissonance cycle |
 | `listImportableBattleRuns` | Run history |
+| `readSaveSeriesFromSaveRoot` | Runs and tournaments by date, and records by tier, as `{x, y}` series |
 
 Plus perks, "killed by" and per-run battle report fields — see [`src/save/index.ts`](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main/src/save/index.ts).
 
