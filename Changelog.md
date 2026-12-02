@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 3.8.1 (2026-12-02)
+
+No changes to the SDK in this release.
+
 ## 3.8.0 (2026-12-02)
 
 No changes to the SDK in this release.
