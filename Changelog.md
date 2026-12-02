@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 3.5.6 (2026-12-02)
+
+No changes to the SDK in this release.
+
 ## 3.5.5 (2026-12-01)
 
 No changes to the SDK in this release.
