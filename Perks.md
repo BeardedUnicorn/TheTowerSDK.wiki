@@ -33,7 +33,7 @@
 | Interest x1.50 | 5 |
 | Land Mine Damage x3.50 | 5 |
 | Free Upgrade Chance for All +5.0% | 5 |
-| Defense Percent +4.00 | 5 |
+| Defense Percent +4.00% | 5 |
 | Bounce Shot +2 | 3 |
 | Perk Wave Requirement -20.00% | 3 |
 | Orbs +1 | 2 |
