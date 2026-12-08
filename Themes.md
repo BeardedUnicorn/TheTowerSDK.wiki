@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Themes
 
@@ -270,4 +270,4 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 
 ---
 
-_Read from `THEMES`, `THEME_CATEGORY_BONUS`, `THEME_PASSIVE_FORMULA` in `@beardedunicorn/thetowersdk/data`. Game data as of v29.2.0._
+_Read from `THEMES`, `THEME_CATEGORY_BONUS`, `THEME_PASSIVE_FORMULA` in `@beardedunicorn/thetowersdk/data`. Game data as of v30.0.0._

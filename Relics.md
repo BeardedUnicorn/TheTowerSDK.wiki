@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Relics
 
@@ -434,4 +434,4 @@ Utility relic totals cover coin and cash economy, free-upgrade rates, recovery, 
 
 ---
 
-_Read from `RELIC_TEMPLATES`, `RELIC_UNLOCK_METHODS`, `RELIC_TOTAL_BONUS_CATEGORIES` in `@beardedunicorn/thetowersdk/data`. Game data as of v29.2.0._
+_Read from `RELIC_TEMPLATES`, `RELIC_UNLOCK_METHODS`, `RELIC_TOTAL_BONUS_CATEGORIES` in `@beardedunicorn/thetowersdk/data`. Game data as of v30.0.0._

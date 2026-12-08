@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Vault: Harmony
 
@@ -14,6 +14,7 @@
 | Ad Gem Stack | 4 | 10 | 130 | 5 | plain |
 | Damage Cap Slider | 1 | 25 | 25 | 1 | plain |
 | Global Presets | 1 | 20 | 20 | 3 | plain |
+| Perk Presets | 1 | 20 | 20 | 3 | plain |
 
 ## Cards
 
@@ -103,4 +104,4 @@ Back to [The Vault](The-Vault).
 
 ---
 
-_Read from `VAULT_V29_HARMONY` in `@beardedunicorn/thetowersdk/data`. Game data as of v29.2.0._
+_Read from `VAULT_V29_HARMONY` in `@beardedunicorn/thetowersdk/data`. Game data as of v30.0.0._

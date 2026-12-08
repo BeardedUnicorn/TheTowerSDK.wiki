@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Ultimate Weapon Plus
 
@@ -17,9 +17,10 @@ The named second ability on each ultimate weapon. Distinct mechanics, not strong
 | 6 | 2200 |
 | 7 | 2900 |
 | 8 | 3800 |
-| 9 | -/- |
+| 9 | 4800 |
+| 10 | -/- |
 
-Total to unlock all: 14650 stones.
+Total to unlock all: 19450 stones.
 
 ## Chain Lightning: Smite
 
@@ -246,4 +247,4 @@ Back to [Ultimate Weapons](Ultimate-Weapons).
 
 ---
 
-_Read from `uwPlusUpgradeSections`, `uwPlusUnlockCostsByOwnedCount` in `@beardedunicorn/thetowersdk/charts`. Game data as of v29.2.0._
+_Read from `uwPlusUpgradeSections`, `uwPlusUnlockCostsByOwnedCount` in `@beardedunicorn/thetowersdk/charts`. Game data as of v30.0.0._

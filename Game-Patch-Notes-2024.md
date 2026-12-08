@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Game Patch Notes 2024
 
@@ -471,7 +471,7 @@ Other:
 https://discord.com/channels/850137217828388904/1261036026122469406
 https://ptb.discord.com/channels/850137217828388904/1262084412607168645
 
-## 2024-07-15 · Bugfix
+## 2024-07-15 · 24 · Bugfix
 
 Hello everyone!
 Another major update is rolling out with huge improvements to many exciting game systems. We have also included some long awaited new labs, enhancements, and bug fixes.
@@ -848,4 +848,4 @@ Back to [Game Patch Notes](Game-Patch-Notes).
 
 ---
 
-_Read from `PATCH_NOTES` in `@beardedunicorn/thetowersdk/knowledge`. Game data as of v29.2.0._
+_Read from `PATCH_NOTES` in `@beardedunicorn/thetowersdk/knowledge`. Game data as of v30.0.0._

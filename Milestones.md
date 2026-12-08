@@ -1,4 +1,4 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Milestones
 
@@ -77,4 +77,4 @@
 
 ---
 
-_Read from `MILESTONE_TOTAL_ROWS`, `MILESTONE_SYSTEM_UNLOCK_ROWS` in `@beardedunicorn/thetowersdk/data`. Game data as of v29.2.0._
+_Read from `MILESTONE_TOTAL_ROWS`, `MILESTONE_SYSTEM_UNLOCK_ROWS` in `@beardedunicorn/thetowersdk/data`. Game data as of v30.0.0._

@@ -1,6 +1,117 @@
-> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v29.2.0. Edits made here are overwritten on the next push._
+> _Generated from the data in the [thetowersdk repository](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main), game version v30.0.0. Edits made here are overwritten on the next push._
 
 # Game Patch Notes 2026
+
+## 2026-12-04 · Note
+
+**__*This patch is 3 messages, please check that you've read them all!*__****Visual and UI**
+- Adjusted "New!" text pop-up for new labs in the Lab menu.
+- Improved the Events progress bar to line up correctly with the reward thresholds for relics.
+- 'Hide Completed' toggle no longer hides all labs while searching during a battle.
+- Removed the '+ level up' button from Module details during a battle.
+- Removed the ability for a player to Respec bots when they don't have any bots unlocked.
+- The Perk UI no longer shows 'New Perk' after all available Perks are granted.
+- Owning too many Reroll Shards no longer makes the count go negative.
+- Workshop stats during a battle now correctly reflect all Battle Conditions.
+- Removed an incorrect warning that would appear when starting a Battle after leveling up a Guardian Chip.
+- You can now change your background during a battle without also changing your Tower skin.
+- Shard totals in the Module Assist menu now update correctly.
+- Android 'back' button and back-swipe navigation open the Exit Game confirmation window.
+- Auto restart now works when your device goes to sleep (e.g., phone face down).
+- Fixed an issue where the Orb Adjuster would still be visible during a Defense Dissonant Run.
+- Various translation and text alignment improvements throughout the app.
+
+## 2026-12-04 · Note
+
+**__*This patch is 3 messages, please check that you've read them all! *__****Changelog**
+Here is a full look at the changes:
+**Gameplay**
+- Overcharge changes:
+  - Enemy Attack Speed slow affects Overcharge from spawn until it finishes its first shot.
+  - After its first shot, Overcharge clears all attack speed reduction, is immune to other slowing effects, and continues to fire normally.
+  - Each new Overcharge that spawns is slowed as normal.
+- Fleet enemies' mass now stops growing once it reaches 10x their starting mass.
+**Quality of Life**
+- The Golden Tower Guarantee: If you haven't been offered Golden Tower yet, it's guaranteed to appear in one of your upcoming Ultimate Weapon choices:
+  - Fewer than three UWs: it appears as an option for your third UW.
+  - Three or more UWs: it appears in your next set of options. If your next options are already showing, it appears in the set after that.
+  - If you pass on Golden Tower when it's offered, it's no longer guaranteed and has the same chance to appear as any other UW.
+- Heat now calculates its level after Intro Sprint or Wave Skip is applied, so it accurately matches what wave you're on.
+  - Each Heat step will now come in one wave earlier during Intro Sprint, which gives a smoother, more accurate difficulty curve.
+    - Total difficulty isn't increasing and the change applies to everyone equally, tournaments included.
+- Improved the wording of a warning shown when spending medals would lock you out of a Preset.
+- Added a reminder message 7 days before a Guild season ends.
+- You can now select Cards in the drop-rates menu to see their stats/effects.
+- Resized the icons on the left side of the Battle screen (Events, Guilds, etc) to make room for more icons.
+- Updated the Module merge UI to better show the required Modules.
+- Added a confirmation popup when purchasing a Card slot.
+- 'Buy 1 workshop upgrade' Daily Mission now counts Ultimate Weapon upgrades.
+- Added a currency spending log for Stones and Gems in Settings → Stats.
+  - Track Stone and Gem spending from v30 onward!
+- Updated the Auto Pick Perks UI to match Life Save Ordering.
+- Relics unlocked during an active battle will now apply their effects immediately.
+- Improved internal checks for mailing our weekly Gem gifts.
+- Added Chain Lightning+'s Smite ability to your in-run stats! Chain Lightning should now track its base values and related bonuses correctly.
+- Added extra checks to ensure you can always upgrade Guardians when you have enough Bits.
+- The tutorial now always gives new players enough coins to finish its guided upgrade.
+- Updated the app icon to be ready for the winter.
+**Bugfixes****Gameplay**
+- The Ray Elite enemy now shows correct values in the Wave Info tab.
+- Fixed an issue where players could pull modules after reaching the 350 threshold limit.
+- Damage cap sliders are now locked during Intro Sprint.
+- Locked substats can no longer be rerolled.
+- Smart Missiles no longer fire outside of their cooldown at the start of a battle.
+- Tower health no longer drops below its correct value when resuming a battle.
+- The Death Penalty module now works correctly when restarting a battle.
+- Spotlight Missiles no longer miss their targets while Chrono Field+ is active.
+- The Protector Damage Reduction research now applies the correct reduction values.
+- The Bounty Guardian Chip now applies correctly even if the enemy dies before the effect reaches it.
+- Spending Bits in one Guardian preset no longer blocks upgrades in your other Guardian presets.
+- Exiting a battle right after the Tower dies no longer opens multiple windows at once.
+- Fixed an issue where the 'Brain Net' relic was not applying its bonus correctly.
+
+## 2026-12-04 · 30 · Update
+
+**v30 Patch Notes PREVIEW - December 4, 2026 -****__*This patch is 3 messages, please check that you've read them all! *__**
+
+
+Hello Tower Defenders! We are excited to share that our final major update of the year is approaching. We plan to release this update next week, but in the meantime we wanted to share these notes early. This update covers a brand new Ultimate Weapon, a new Preset, the ability to play Tournaments mid-run, and some additional bugfixes and quality-of-life improvements to close out the year.
+**The Dome**
+This update features a new addition to our Ultimate Weapon roster: The Dome! This defense-focused Ultimate Weapon reduces incoming enemy damage, and gets stronger the longer your Tower goes without getting hit.
+**Description**
+- Description: Blocks {X}% of all incoming enemy damage. Every {X}s, the Dome gets {X}% stronger, but a hit resets it to its base value.
+  - **Block %**: Blocks a percentage of incoming enemy damage [25% → 80%]
+  - **Amplification**: Extra block applied to remaining damage on each activation [1% → 20%]
+  - **Cooldown**: Time between activations [300s → 50s]
+- **Preservation (UW+)**: When hit, keep up to {X} activations. [1 → 11]
+- The Dome will have Core substats and Perks (random-UW and UW-specific) on release, with labs added in a future content update
+***__EDIT: Cost to unlock UW10: 3650 and UW10+ is 4800!__*****Activations and Stacking Interactions**
+Here is some additional insight into how activations and stacking work with The Dome:
+- The Dome's base Block % is always active, even when enemies constantly attack your Tower.
+- Each activation blocks an extra [Amplification] of the damage still getting through, so each one adds a little less than the last. Block % is currently capped at 99.99%.
+- On Wave Skip, if there was an activation, you get an activation for each wave you skipped.
+- Any hit that deals damage to your Tower or Wall health resets your stacks.
+- Stacks are kept when using life-saving tools and during instances of immortality/invincibility.
+- Toggling The Dome off mid-run resets its stacks to 0.
+- Special enemy interactions:
+  - **Vampire Elite**: Its drain doesn't reset your stacks, but The Dome doesn't reduce its power either.
+  - **Commander and Saboteur**: Both deal 0 damage, so they don't affect your current stacks.**Perk Presets**
+We have added another level to our existing Presets lab: Perk Presets! This lab costs 350T coins and unlocks two Perk presets.
+- **Impacted by Perk Presets**: First Perk Choice, Auto Pick Ranking, and Ban Perks.
+- **Not Impacted** (always applied with same values): Auto Pick Perk, Standard Perk Bonus, Improved Trade-off Perks, Perk Option Quantity, and Waves Required
+
+The Vault will have an addition in the Harmony section with three additional Perk Preset slots.
+**Additional Perk Adjustments**
+The First Perk Choice lab has two new levels, and Ban Perks has one more, for 9 bans total.
+- With all three First Perk Choice levels, you choose a perk that's guaranteed to be offered for each of your first three Perk choices in a run.
+- A perk that can be taken more than once in a run can fill more than one of those slots in Perks → First Perks.
+**Dual Game Instances**
+We are excited to share that you can now enter a Tournament, even when a normal run is in progress! Our work this year on a game pause system and Presets made this possible.
+
+In short: you can pause one existing run (Tier or Dissonant) and enter a Tournament with the same preset, or a different preset by using the Global Preset feature.
+- If you don't have Global Presets unlocked, you can enter a Tournament with your current loadout.
+  - To change your loadout without Global Presets, you'll need to end your in-progress run.
+- If you do have Global Presets unlocked, you can enter a Tournament with your assigned Tournament preset.
 
 ## 2026-11-24 · 29.2.3 · Update
 
@@ -641,7 +752,7 @@ We are open to exploring other preset opportunities in the future, such as Perks
 
 This is also a stepping stone into another goal we have, which is to implement the functionality to pause a Tier run and enter into a tournament.
 
-## 2026-08-25 · Update
+## 2026-08-25 · 29 · Update
 
 **v29 Patch Notes****THERE ARE A FEW MESSAGES READ THEM ALL!!!**
 
@@ -1151,7 +1262,7 @@ For normal tiers, the only change is that the Enemy Skip Decay Overheat conditio
 
 Overheat will appear in tournament runs as well, and can be viewed in the existing Heat button. We have added 4 new Overheat Conditions that will only appear in tournaments:
 
-## 2026-04-07 · Update
+## 2026-04-07 · 28 · Update
 
 **v28 Update (Read all of the messages!)**
 
@@ -1335,4 +1446,4 @@ Back to [Game Patch Notes](Game-Patch-Notes).
 
 ---
 
-_Read from `PATCH_NOTES` in `@beardedunicorn/thetowersdk/knowledge`. Game data as of v29.2.0._
+_Read from `PATCH_NOTES` in `@beardedunicorn/thetowersdk/knowledge`. Game data as of v30.0.0._
