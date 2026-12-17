@@ -2,6 +2,42 @@
 
 # Game Patch Notes 2026
 
+## 2026-12-17 · 30.0.2 · Update
+
+**v30.0.2 Patch Notes - December 17, 2026**
+
+Hi Tower Defenders! We have one more update heading your way before our team heads out for the holidays. We appreciate your feedback and patience with this one. We’ll be rolling out the update shortly, and plan to have the next tournament locked to this version.
+
+**Changelog**
+* Reverted a change made to an interaction between Chain Lightning and Super Tower Mastery.
+  * The previous update had resolved an issue where Super Tower Mastery was applying twice to Chain Lightning.
+    * If we adjust this in the future, we’ll pair it with balance changes to keep the expectation of Chain Lightning’s performance.
+* Summon Chip no longer desyncs when switching between Tournament and normal Tier runs while utilizing the Dual Run feature.
+* Resolved a soft-lock instance when a new user exits a battle-end pop-up using their device’s back button.
+* Resolved a soft-lock instance when a new player navigates to the Card menu during a Battle.
+* Fixed an issue where Legendary and Epic relics were not appearing as expected in your Relic inventory.
+
+Thanks for your patience everyone, we will see you Monday for the last Tea of the year, and we hope you have a wonderful holiday season!
+
+## 2026-12-14 · 30.0.1 · Update
+
+**v30.0.1 Patch Notes - December 14, 2026**
+
+Hi Tower Defenders! We have a small update rolling out shortly. This includes a few fixes from our v30 update that we wanted to get fixed prior to the holiday season. Our plan is to tournament lock to this version in time for our upcoming tournament.
+
+**Changelog**
+* Your Game Speed is now saved in different gameplay instances (Tier and Tournament) and should appropriately apply and save any Perk bonuses.
+* Fixed an issue where unavailable Module substats (on slot levels you haven't reached yet) would sometimes prevent you from rolling that specific effect when determining your active substats.
+* Fixed an issue where Chain Lightning applied the Super Tower Mastery bonus twice during Super Tower.
+* Corrected the Chrono Field Damage Reduction description: it applies before Defense Absolute, not after.
+* Fixed two soft-locks in the new player tutorial involving the Tournament tutorial and the Login Calendar.
+* Fixed an issue where the Cards and Labs buttons could open Battle History if it was open when your previous run ended.
+* Various UI and translation improvements, including The Dome's name now displaying in all supported languages.
+
+*As a heads up: we’re aware of a Summon chip syncing issue when utilizing the Dual Run feature. To avoid this, we encourage you to end your current run and start a new tournament sequence instead of pausing your current run. We’re working on a fix that we’re looking to roll out near the beginning of 2027!*
+
+ Thanks for your patience, and happy holidays from all of us on The Tower team!
+
 ## 2026-12-04 · Note
 
 **__*This patch is 3 messages, please check that you've read them all!*__****Visual and UI**
