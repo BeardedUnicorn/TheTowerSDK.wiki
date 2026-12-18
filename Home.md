@@ -22,7 +22,7 @@ npm install @beardedunicorn/thetowersdk
 - **Formulas** — enemy scaling, damage, ultimate weapons, drops and workshop stats, as functions you
   call with a tier, a wave or a level.
 - **Charts** — every level progression is already a plot-ready series, so the shipped catalogs cover
-  [909 chartable series](Charts), each with an id to fetch it by, without you authoring one.
+  [919 chartable series](Charts), each with an id to fetch it by, without you authoring one.
 
 TypeScript, MIT licensed, one runtime dependency (`zod`).
 

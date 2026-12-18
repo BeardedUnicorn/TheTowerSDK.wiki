@@ -31,7 +31,7 @@ The two layers sharing the name workshop — coin upgrades and the far costlier 
 | [Health](Workshop-Health) | 6001 | 5 | 6.71B |
 | [Interest / Wave](Workshop-Interest-Wave) | 100 | 0 | 5.94 |
 | [Knockback Chance](Workshop-Knockback-Chance) | 81 | 0 | 80 |
-| [Knockback Force](Workshop-Knockback-Force) | 41 | 0.4 | 6.08 |
+| [Knockback Force](Workshop-Knockback-Force) | 41 | 0.4 | 6.1312 |
 | [Land Mine Chance](Workshop-Land-Mine-Chance) | 51 | 0 | 30 |
 | [Land Mine Damage](Workshop-Land-Mine-Damage) | 201 | 100 | 2,100 |
 | [Land Mine Radius](Workshop-Land-Mine-Radius) | 51 | 0.5 | 1.5 |

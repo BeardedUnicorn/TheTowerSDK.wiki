@@ -6,6 +6,7 @@
 | --- | --- |
 | **Category** | Ultimate Weapon |
 | **Levels** | 1 |
+| **Unlocks at** | Tier 14, wave 20 |
 
 ## Levels
 

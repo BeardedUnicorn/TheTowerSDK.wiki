@@ -9,6 +9,7 @@ Multiplies Cells earned
 | **Category** | Card Mastery |
 | **Levels** | 10 |
 | **Unit** | multi |
+| **Unlocks at** | Tier 16, wave 100 |
 
 ## Levels
 

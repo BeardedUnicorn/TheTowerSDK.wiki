@@ -14,6 +14,7 @@ The four equippable modules and their assists — rarity ladders, level caps, su
 | [Havoc Bringer](Module-Havoc-Bringer) | HB | Yes | Epic to Ancestral 5 |
 | [Shrink Ray](Module-Shrink-Ray) | SR | Yes | Epic to Ancestral 5 |
 | [Amplifying Strike](Module-Amplifying-Strike) | AS | Yes | Epic to Ancestral 5 |
+| [Acceleration Augment](Module-Acceleration-Augment) | AA | Yes | Epic to Ancestral 5 |
 | [Gilded Sniper](Module-Gilded-Sniper) | GS | Yes | Epic to Ancestral 5 |
 | [Omniboost Blitzer](Module-Omniboost-Blitzer) | OB | No | Rare to Legendary + |
 | [Rapidreach Blitzer](Module-Rapidreach-Blitzer) | RB | No | Rare to Legendary + |

@@ -6,6 +6,7 @@
 | --- | --- |
 | **Category** | Attack |
 | **Levels** | 40 |
+| **Unlocks at** | Tier 5, wave 200 |
 
 ## Levels
 

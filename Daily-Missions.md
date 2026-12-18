@@ -15,14 +15,14 @@ The only income that needs no run, and the bracket rule that changes it sevenfol
 | Common | Kill {0} ranged enemies | 2, 4, 6 |
 | Common | Kill {0} tank enemies | 20, 35, 50 |
 | Common | Tap {0} floating gems | 1, 2, 3 |
-| Common | Claim Ad Gems {0} times | 1, 2, 3 |
+| WatchAd | Claim Ad Gems {0} times | 1, 2, 3 |
 | Common | Advance through a total of {0} waves | 30, 50, 70 |
 | Common | Hit {0} enemies with critical hits | 100, 150, 200 |
-| Perk | Bounce shots through {0} enemies | 100, 150, 200 |
-| Perk | Hit {0} enemies with super critical hits | 10, 20, 30 |
-| Fixed | Apply knockback on {0} enemies | 40, 60, 80 |
-| Fixed | Kill {0} enemies with orbs | 60, 80, 100, 120 |
-| Fixed | Kill {0} enemies with workshop land mines | 60, 80, 100, 120 |
+| AtkUpgrade | Bounce shots through {0} enemies | 100, 150, 200 |
+| AtkUpgrade | Hit {0} enemies with super critical hits | 10, 20, 30 |
+| DefUpgrade | Apply knockback on {0} enemies | 40, 60, 80 |
+| DefUpgrade | Kill {0} enemies with orbs | 60, 80, 100, 120 |
+| DefUpgrade | Kill {0} enemies with workshop land mines | 60, 80, 100, 120 |
 | UtlUpgrade | Skip enemy level {0} times | 3, 5, 7, 10 |
 | UltimateWeapon | Hit {0} enemies with Chain Lightning | 25, 40, 60, 80 |
 | UltimateWeapon | Kill {0} enemies with Death Wave | 15, 25, 35, 50 |

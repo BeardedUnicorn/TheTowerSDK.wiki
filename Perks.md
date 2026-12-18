@@ -60,6 +60,7 @@
 | Chrono Field Duration +5s | 1 |
 | Black Hole Duration +12.0s | 1 |
 | Spotlight Damage Bonus x1.5 | 1 |
+| The Dome Cooldown -20% | 1 |
 
 - Ultimate Weapon perks only appear when the affected weapon is unlocked.
 - If the player unlocks a weapon through the random ultimate weapon perk, that weapon-specific perk can then appear during the same run.

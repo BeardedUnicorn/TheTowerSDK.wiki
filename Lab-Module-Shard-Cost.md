@@ -6,6 +6,7 @@
 | --- | --- |
 | **Category** | Modules |
 | **Levels** | 30 |
+| **Unlocks at** | Tier 10, wave 40 |
 
 ## Levels
 

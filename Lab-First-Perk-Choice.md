@@ -5,7 +5,7 @@
 |  |  |
 | --- | --- |
 | **Category** | Perks |
-| **Levels** | 1 |
+| **Levels** | 3 |
 | **Unlocks at** | Tier 2, wave 250 |
 
 ## Levels
@@ -13,6 +13,8 @@
 | Level | Value | Research time | Coin cost |
 | --- | --- | --- | --- |
 | 1 | 1 | 111:06:00 | 1B |
+| 2 | 2 | 480:00:00 | 1T |
+| 3 | 3 | 1920:00:00 | 1q |
 
 Back to [Labs](Labs).
 

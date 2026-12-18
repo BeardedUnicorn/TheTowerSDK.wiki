@@ -10,13 +10,13 @@ Coin Bonus = 1 + 0.004 x Tower Theme Quantity + 0.008 x Background Theme Quantit
 
 | Group | Bonus per theme owned | Themes listed |
 | --- | --- | --- |
-| Tower | +0.4% | 62 |
-| Background | +0.8% | 61 |
+| Tower | +0.4% | 64 |
+| Background | +0.8% | 63 |
 | Milestone | +0.4% | 24 |
 | Songs | +0.6% | 9 |
-| Guardian | +0.6% | 25 |
-| Menu | +0.6% | 12 |
-| Profile Banner | +0.6% | 13 |
+| Guardian | +0.6% | 27 |
+| Menu | +0.6% | 13 |
+| Profile Banner | +0.6% | 14 |
 
 The SDK marks these groups as not yet reconciled with the game, so their lists may be incomplete: Songs, Profile Banner.
 
@@ -86,6 +86,8 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Fractal Tower | — |
 | Baby Dragon | — |
 | Morning Star | — |
+| Penguin | — |
+| Vinyl Record | — |
 
 ## Background
 
@@ -152,6 +154,8 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Fractals | — |
 | Dragon Treasure | — |
 | Tower's Workshop | — |
+| Ice Skating | — |
+| Vinyl | — |
 
 ## Milestone
 
@@ -225,6 +229,8 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Pal |
 | Yorick |
 | Mercy |
+| Jazz |
+| Junior |
 
 ## Menu
 
@@ -242,6 +248,7 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Coral Reef | — |
 | Fairy Forest | — |
 | Dragon Treasure | — |
+| Vinyl | — |
 
 ## Profile Banner
 
@@ -260,6 +267,7 @@ The SDK marks these groups as not yet reconciled with the game, so their lists m
 | Coral Reef |
 | Fairy Forest |
 | Dragon Treasure |
+| Vinyl |
 
 ## Where Themes Come From
 

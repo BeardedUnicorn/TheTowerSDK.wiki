@@ -15,6 +15,7 @@ The nine ultimate weapons, their three stats each, and the damage formula.
 | [Death Wave](Ultimate-Weapon-Death-Wave) | Damage, Quantity, Cooldown, Kill Wall |
 | [Smart Missiles](Ultimate-Weapon-Smart-Missiles) | Damage, Quantity, Cooldown, Cover Fire |
 | [Chain Lightning](Ultimate-Weapon-Chain-Lightning) | Damage, Quantity, Chance, Smite |
+| [The Dome](Ultimate-Weapon-The-Dome) | Block %, Amplification, Cooldown, Preservation |
 
 See also [Ultimate Weapon Plus](Ultimate-Weapon-Plus).
 

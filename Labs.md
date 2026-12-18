@@ -18,7 +18,7 @@ Permanent research bought with coins and time.
 | [Max Rend Armor Multiplier](Lab-Max-Rend-Armor-Multiplier) | 30 | Tier 13, wave 10 |
 | [Range](Lab-Range) | 80 | Tier 2, wave 30 |
 | [Super Crit Chance](Lab-Super-Crit-Chance) | 50 | Tier 5, wave 200 |
-| [Super Crit Mult](Lab-Super-Crit-Mult) | 40 | — |
+| [Super Crit Mult](Lab-Super-Crit-Mult) | 40 | Tier 5, wave 200 |
 
 ## Battle Condition (Durations/Reductions)
 
@@ -63,14 +63,14 @@ Permanent research bought with coins and time.
 
 | Lab | Levels | Unlocks at |
 | --- | --- | --- |
-| [Amplify Bot - Cooldown](Lab-Amplify-Bot-Cooldown) | 25 | — |
-| [Amplify Bot - Duration](Lab-Amplify-Bot-Duration) | 20 | — |
+| [Amplify Bot - Cooldown](Lab-Amplify-Bot-Cooldown) | 25 | Tier 5, wave 90 |
+| [Amplify Bot - Duration](Lab-Amplify-Bot-Duration) | 20 | Tier 10, wave 50 |
 | [Bot Bot - Cooldown](Lab-Bot-Bot-Cooldown) | 25 | Tier 6, wave 60 |
 | [Bot Bot - Duration](Lab-Bot-Bot-Duration) | 20 | Tier 10, wave 50 |
 | [Flame Bot - Burn Stack](Lab-Flame-Bot-Burn-Stack) | 5 | Tier 10, wave 50 |
 | [Flame Bot - Cooldown](Lab-Flame-Bot-Cooldown) | 25 | Tier 5, wave 60 |
-| [Golden Bot - Cooldown](Lab-Golden-Bot-Cooldown) | 25 | — |
-| [Golden Bot - Duration](Lab-Golden-Bot-Duration) | 20 | — |
+| [Golden Bot - Cooldown](Lab-Golden-Bot-Cooldown) | 25 | Tier 5, wave 80 |
+| [Golden Bot - Duration](Lab-Golden-Bot-Duration) | 20 | Tier 10, wave 50 |
 | [Thunder Bot - Cooldown](Lab-Thunder-Bot-Cooldown) | 25 | Tier 5, wave 70 |
 | [Thunder Bot - Linger Time](Lab-Thunder-Bot-Linger-Time) | 20 | Tier 10, wave 50 |
 
@@ -82,7 +82,7 @@ Permanent research bought with coins and time.
 | [Attack Speed Mastery](Lab-Attack-Speed-Mastery) | 10 | Tier 16, wave 100 |
 | [Berzerker Mastery](Lab-Berzerker-Mastery) | 10 | — |
 | [Cash Mastery](Lab-Cash-Mastery) | 10 | Tier 16, wave 100 |
-| [Cells Mastery](Lab-Cells-Mastery) | 10 | — |
+| [Cells Mastery](Lab-Cells-Mastery) | 10 | Tier 16, wave 100 |
 | [Coins Mastery](Lab-Coins-Mastery) | 10 | Tier 16, wave 100 |
 | [Critical Chance Mastery](Lab-Critical-Chance-Mastery) | 10 | Tier 16, wave 100 |
 | [Critical Coin Mastery](Lab-Critical-Coin-Mastery) | 10 | Tier 16, wave 100 |
@@ -103,7 +103,7 @@ Permanent research bought with coins and time.
 | [Nuke Mastery](Lab-Nuke-Mastery) | 10 | Tier 16, wave 100 |
 | [Plasma Cannon Mastery](Lab-Plasma-Cannon-Mastery) | 10 | Tier 16, wave 100 |
 | [Range Mastery](Lab-Range-Mastery) | 10 | Tier 16, wave 100 |
-| [Recovery Package Chance Mastery](Lab-Recovery-Package-Chance-Mastery) | 10 | Tier 16, wave 100 |
+| [Recovery Package Chance Mastery](Lab-Recovery-Package-Chance-Mastery) | 10 | — |
 | [Second Wind Mastery](Lab-Second-Wind-Mastery) | 10 | Tier 16, wave 100 |
 | [Slow Aura Mastery](Lab-Slow-Aura-Mastery) | 10 | Tier 16, wave 100 |
 | [Super Tower Mastery](Lab-Super-Tower-Mastery) | 10 | Tier 16, wave 100 |
@@ -137,7 +137,7 @@ Permanent research bought with coins and time.
 | [Health Regen](Lab-Health-Regen) | 100 | — |
 | [Land Mine Damage](Lab-Land-Mine-Damage) | 20 | Tier 6, wave 30 |
 | [Land Mine Decay](Lab-Land-Mine-Decay) | 35 | Tier 6, wave 30 |
-| [Orbs Boss Hit](Lab-Orbs-Boss-Hit) | 10 | — |
+| [Orbs Boss Hit](Lab-Orbs-Boss-Hit) | 10 | Tier 6, wave 750 |
 | [Orbs Speed](Lab-Orbs-Speed) | 20 | Tier 3, wave 80 |
 | [Shockwave Size](Lab-Shockwave-Size) | 20 | Tier 3, wave 50 |
 | [Wall Fortification](Lab-Wall-Fortification) | 60 | Tier 14, wave 40 |
@@ -186,7 +186,7 @@ Permanent research bought with coins and time.
 | --- | --- | --- |
 | [Battle Condition Reduction](Lab-Battle-Condition-Reduction) | 10 | Tier 18, wave 1000 |
 | [Buy Multiplier](Lab-Buy-Multiplier) | 4 | Tier 2, wave 20 |
-| [Presets](Lab-Presets) | 5 | Tier 1, wave 400 |
+| [Presets](Lab-Presets) | 6 | — |
 | [Dissonant Echo - Attack](Lab-Dissonant-Echo-Attack) | 21 | Tier 17, wave 60 |
 | [Dissonant Echo - Defense](Lab-Dissonant-Echo-Defense) | 21 | Tier 17, wave 60 |
 | [Dissonant Echo - Ultimate Weapons](Lab-Dissonant-Echo-Ultimate-Weapons) | 21 | Tier 17, wave 60 |
@@ -231,7 +231,7 @@ Permanent research bought with coins and time.
 | [Daily Mission Shards](Lab-Daily-Mission-Shards) | 50 | Tier 4, wave 70 |
 | [Generator Effect Bans](Lab-Generator-Effect-Bans) | 3 | Tier 10, wave 40 |
 | [Module Coin Cost](Lab-Module-Coin-Cost) | 30 | Tier 10, wave 40 |
-| [Module Shard Cost](Lab-Module-Shard-Cost) | 30 | — |
+| [Module Shard Cost](Lab-Module-Shard-Cost) | 30 | Tier 10, wave 40 |
 | [Rare Drop Chance](Lab-Rare-Drop-Chance) | 10 | Tier 10, wave 40 |
 | [Reroll Shards](Lab-Reroll-Shards) | 100 | Tier 4, wave 70 |
 | [Shatter Shards](Lab-Shatter-Shards) | 5 | Tier 16, wave 40 |
@@ -243,8 +243,8 @@ Permanent research bought with coins and time.
 | --- | --- | --- |
 | [Auto Pick Perks](Lab-Auto-Pick-Perks) | 1 | Tier 4, wave 50 |
 | [Auto Pick Ranking](Lab-Auto-Pick-Ranking) | 32 | Tier 6, wave 10 |
-| [Ban Perks](Lab-Ban-Perks) | 8 | Tier 5, wave 40 |
-| [First Perk Choice](Lab-First-Perk-Choice) | 1 | Tier 2, wave 250 |
+| [Ban Perks](Lab-Ban-Perks) | 9 | Tier 5, wave 40 |
+| [First Perk Choice](Lab-First-Perk-Choice) | 3 | Tier 2, wave 250 |
 | [Improve Trade-off Perks](Lab-Improve-Trade-off-Perks) | 10 | Tier 2, wave 400 |
 | [Perk Option Quantity](Lab-Perk-Option-Quantity) | 2 | Tier 4, wave 80 |
 | [Standard Perks Bonus](Lab-Standard-Perks-Bonus) | 25 | Tier 2, wave 150 |
@@ -257,7 +257,7 @@ Permanent research bought with coins and time.
 | --- | --- | --- |
 | [Black Hole Coin Bonus](Lab-Black-Hole-Coin-Bonus) | 20 | Tier 5, wave 150 |
 | [Black Hole Damage](Lab-Black-Hole-Damage) | 10 | Tier 5, wave 150 |
-| [Black Hole disable Ranged Enemies](Lab-Black-Hole-disable-Ranged-Enemies) | 1 | — |
+| [Black Hole disable Ranged Enemies](Lab-Black-Hole-disable-Ranged-Enemies) | 1 | Tier 14, wave 20 |
 | [Chain Lightning Shock](Lab-Chain-Lightning-Shock) | 1 | Tier 7, wave 60 |
 | [Shock Chance](Lab-Shock-Chance) | 30 | Tier 7, wave 60 |
 | [Shock Multiplier](Lab-Shock-Multiplier) | 14 | Tier 7, wave 60 |
@@ -274,22 +274,22 @@ Permanent research bought with coins and time.
 | [Extra Black Hole](Lab-Extra-Black-Hole) | 1 | Tier 5, wave 500 |
 | [Golden Tower Bonus](Lab-Golden-Tower-Bonus) | 25 | Tier 4, wave 200 |
 | [Golden Tower Duration](Lab-Golden-Tower-Duration) | 20 | Tier 4, wave 200 |
-| [Inner Land Mine - Chrono Jump](Lab-Inner-Land-Mine-Chrono-Jump) | 10 | With its ultimate weapon |
+| [Inner Land Mine - Chrono Jump](Lab-Inner-Land-Mine-Chrono-Jump) | 10 | Tier 7, wave 40 |
 | [Inner Mine Blast Radius](Lab-Inner-Mine-Blast-Radius) | 20 | Tier 7, wave 40 |
 | [Inner Mine Rotation Speed](Lab-Inner-Mine-Rotation-Speed) | 20 | Tier 7, wave 40 |
 | [Inner Mine Stun](Lab-Inner-Mine-Stun) | 1 | Tier 7, wave 40 |
 | [Missile Amplifier](Lab-Missile-Amplifier) | 25 | Tier 7, wave 30 |
 | [Missile Barrage](Lab-Missile-Barrage) | 1 | Tier 8, wave 50 |
 | [Missile Barrage Quantity](Lab-Missile-Barrage-Quantity) | 6 | Tier 8, wave 50 |
-| [Missiles Despawn Time](Lab-Missiles-Despawn-Time) | 20 | — |
-| [Missiles Radius](Lab-Missiles-Radius) | 20 | — |
+| [Missiles Despawn Time](Lab-Missiles-Despawn-Time) | 20 | Tier 7, wave 30 |
+| [Missiles Radius](Lab-Missiles-Radius) | 20 | Tier 7, wave 30 |
 | [Missiles Explosion](Lab-Missiles-Explosion) | 1 | Tier 7, wave 30 |
 | [Recharge Missile Barrage](Lab-Recharge-Missile-Barrage) | 7 | Tier 14, wave 60 |
 | [Lightning Amplifier - Scatter](Lab-Lightning-Amplifier-Scatter) | 30 | Tier 16, wave 60 |
 | [Spotlight Coin Bonus](Lab-Spotlight-Coin-Bonus) | 20 | Tier 7, wave 80 |
 | [Spotlight Missiles](Lab-Spotlight-Missiles) | 18 | Tier 3, wave 400 |
 | [Swamp Radius](Lab-Swamp-Radius) | 30 | Tier 7, wave 50 |
-| [Swamp Rend - Basic Enemies](Lab-Swamp-Rend-Basic-Enemies) | 30 | — |
+| [Swamp Rend - Basic Enemies](Lab-Swamp-Rend-Basic-Enemies) | 30 | Tier 16, wave 50 |
 | [Swamp Rend - Additional Enemies](Lab-Swamp-Rend-Additional-Enemies) | 11 | Tier 16, wave 50 |
 | [Swamp Stun](Lab-Swamp-Stun) | 1 | Tier 7, wave 50 |
 | [Swamp Stun Chance](Lab-Swamp-Stun-Chance) | 30 | Tier 7, wave 50 |

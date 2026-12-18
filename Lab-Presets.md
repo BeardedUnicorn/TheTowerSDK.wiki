@@ -5,8 +5,7 @@
 |  |  |
 | --- | --- |
 | **Category** | Main |
-| **Levels** | 5 |
-| **Unlocks at** | Tier 1, wave 400 |
+| **Levels** | 6 |
 
 ## Levels
 
@@ -17,6 +16,7 @@
 | 3 | 3 | 7d 0h 0m | 3.5B |
 | 4 | 4 | 10d 0h 0m | 350B |
 | 5 | 5 | 14d 0h 0m | 35T |
+| 6 | 6 | 18d 0h 0m | 350T |
 
 Back to [Labs](Labs).
 

@@ -6,6 +6,7 @@
 | --- | --- |
 | **Category** | Defense |
 | **Levels** | 10 |
+| **Unlocks at** | Tier 6, wave 750 |
 
 ## Levels
 

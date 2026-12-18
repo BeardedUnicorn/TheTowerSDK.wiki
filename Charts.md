@@ -99,15 +99,15 @@ every chart over the same array update together — which is the point of
 Markdown, so documentation tables regenerate instead of rotting.
 See [`examples/05-generate-a-cost-table.ts`](https://github.com/BeardedUnicorn/TheTowerSDK/blob/main/examples/05-generate-a-cost-table.ts).
 
-**How much is chartable.** The shipped catalogs support **909 distinct series** — one per measurable
+**How much is chartable.** The shipped catalogs support **919 distinct series** — one per measurable
 field that varies across a level range:
 
 | Source | Series | What varies |
 |---|---|---|
-| Labs | 422 | Coin cost and research time, per lab |
+| Labs | 424 | Coin cost and research time, per lab |
 | Workshop | 144 | Stat value, cash cost, coin cost |
 | Cards | 64 | Level values and mastery values |
-| Ultimate weapons | 72 | Stat value and stone cost, per stat |
+| Ultimate weapons | 80 | Stat value and stone cost, per stat |
 | Guardians | 36 | Chip stat value and cost |
 | Vault (v29) | 91 | Key cost per level, for upgrades with more than one |
 | Vault (pre-v29 trees) | 33 | Key cost per tier, for nodes with more than one |

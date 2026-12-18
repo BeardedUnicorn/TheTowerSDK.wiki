@@ -6,6 +6,7 @@
 | --- | --- |
 | **Category** | Bots |
 | **Levels** | 20 |
+| **Unlocks at** | Tier 10, wave 50 |
 
 ## Levels
 

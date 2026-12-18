@@ -9,7 +9,6 @@ Gives packages a chance to also deliver a common module
 | **Category** | Card Mastery |
 | **Levels** | 10 |
 | **Unit** | percent |
-| **Unlocks at** | Tier 16, wave 100 |
 
 ## Levels
 
