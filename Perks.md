@@ -16,9 +16,9 @@
 
 | Pool | Chance Percent |
 | --- | --- |
-| standard | 65 |
+| standard | 68 |
 | ultimate_weapon | 20 |
-| trade_off | 15 |
+| trade_off | 12 |
 
 ## Standard Perks
 
