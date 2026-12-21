@@ -10,7 +10,7 @@
 
 - Base perk choice count is 2 and can be increased to a maximum of 4 through Perk Option Quantity.
 - First Perk Choice guarantees the selected first perk as the top option on the first offering.
-- Auto Pick Perks always chooses the top choice shown in the list.
+- Auto Pick Perks chooses the highest-ranked perk offered, and the top choice shown when none of them is ranked.
 - Auto Pick Ranking overrides First Perk Choice if a higher-ranked perk is available in that first offering.
 - It is possible for all available choices to be trade-off perks even when other perk types remain in the pool.
 
